@@ -118,6 +118,20 @@
 				.text {
 					color: $grey;
 					line-height: 1.7;
+					// margin-bottom: 1em;
+				}
+
+				.event-gallery-btn {
+					display: inline-block;
+					margin-top: 1.5em;
+					@include btn-mixin();
+					border: none;
+					cursor: pointer;
+
+					@media screen and (max-width: 43em) {
+						// display: block;
+						width: 100%;
+					}
 				}
 			}
 

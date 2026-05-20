@@ -6,9 +6,7 @@
 	position: fixed;
 	top: 0;
 	left: 0;
-	background: rgba(0, 0, 0, 0.521);
-	backdrop-filter: blur(10px);
-	-webkit-backdrop-filter: blur(10px); /* For Safari */
+	@include frosty-bg();
 	height: 100%;
 	width: 100%;
 	z-index: 1;

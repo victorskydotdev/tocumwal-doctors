@@ -14,8 +14,8 @@
 	font-family: 'Outfit', sans-serif;
 }
 
-@mixin sora() {
+@mixin sora($font-weight) {
 	font-family: 'Sora', sans-serif;
-	// font-weight: 700;
+	font-weight: $font-weight;
 	font-style: normal;
 }

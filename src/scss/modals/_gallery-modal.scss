@@ -1,0 +1,153 @@
+@use '../base/utils' as *;
+@use '../base/variables' as *;
+@use '../base/fonts' as *;
+@use '../components/buttons' as *;
+
+.gallery-modal {
+	position: fixed;
+	inset: 0;
+	// @include frosty-bg();
+	background: $dark;
+	height: 100%;
+	width: 100%;
+	z-index: 5;
+	overflow: auto;
+	padding-top: 5em;
+	padding-bottom: 8em;
+
+	.text-heading-section {
+		margin-bottom: 5em;
+		position: relative;
+
+		.img-container {
+			display: flex;
+			justify-content: center;
+			margin-bottom: 1.5em;
+		}
+
+		.heading-text {
+			color: $light;
+			text-align: center;
+			max-width: 700px;
+			margin: 0 auto 1em;
+			font-size: 3rem;
+			line-height: 1.2;
+			position: relative;
+			z-index: 2;
+		}
+
+		.metadata-wrap {
+			display: flex;
+			justify-content: center;
+			gap: 0.5em;
+
+			.date,
+			.location {
+				// position: absolute;
+				top: 50%;
+				transform: translateY(-50%);
+				background: rgb(225, 225, 225, 0.5);
+				padding: 0.5em 1em;
+				border-radius: 10px;
+				width: fit-content;
+				display: block;
+				cursor: pointer;
+
+				i {
+					color: $light;
+					display: inline-block;
+				}
+
+				span {
+					@include sora(600);
+					color: $light;
+					display: inline-block;
+				}
+			}
+		}
+	}
+
+	.gallery-container {
+		width: 90%;
+		margin: 0 auto;
+		position: relative;
+		z-index: 2;
+
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 1em;
+		margin-bottom: 3em;
+
+		.img-wrap {
+			width: 100%;
+			height: 300px;
+			transition: all ease-in 10000ms;
+
+			.img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				border-radius: 15px;
+			}
+		}
+	}
+
+	.btn-wrap {
+		display: flex;
+		justify-content: center;
+
+		.modal-close-btn {
+			@include btn-mixin();
+			border: none;
+			cursor: pointer;
+		}
+	}
+
+	@media screen and (max-width: 62em) {
+		.gallery-container {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media screen and (max-width: 43em) {
+		.text-heading-section {
+			margin-bottom: 5em;
+			position: relative;
+
+			.heading-text {
+				color: $light;
+				text-align: center;
+				max-width: 700px;
+				margin: 0 auto 1.5em;
+				font-size: 2rem;
+				line-height: 1.2;
+				position: relative;
+				z-index: 2;
+			}
+
+			.metadata-wrap {
+				display: grid;
+
+				.date,
+				.location {
+					padding: 0.5em 1em;
+					border-radius: 10px;
+					width: 100%;
+					display: flex;
+					justify-content: center;
+					gap: 0.5em;
+					align-items: center;
+				}
+			}
+		}
+	}
+}
+
+// .fade-away {
+// 	position: fixed;
+// 	top: 2%;
+// 	opacity: 0.5;
+// 	left: 50%;
+// 	transform: translateX(-50%);
+// 	transition: all ease-in 500ms;
+// }

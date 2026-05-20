@@ -50,7 +50,7 @@
 				color: $dark;
 				font-size: 40px;
 				line-height: 1.3;
-				@include sora();
+				@include sora(600);
 				text-transform: uppercase;
 				padding-top: 0.6em;
 				margin-bottom: 10px;
@@ -59,9 +59,9 @@
 			.highlight {
 				line-height: 30px;
 				display: inline-block;
-				font-weight: 600;
+
 				margin-bottom: 1.5em;
-				@include sora;
+				@include sora(600);
 				font-weight: 400;
 				font-size: 20px;
 				color: $dark;

@@ -51,8 +51,8 @@
 				.blog-article-title {
 					font-size: 1.5rem;
 					color: $dark;
-					@include sora();
-					font-weight: 700;
+					@include sora(700);
+
 					margin-bottom: 0.5em;
 				}
 
