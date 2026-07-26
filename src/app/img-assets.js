@@ -2,11 +2,10 @@ import heroBg from '../assets/hero-slider-images/bg1.jpg';
 import aboutIntroImg from '../assets/toc-about-aside.jpg';
 import drEmeka from '../assets/team/dr.emeka.jpg';
 import chioma from '../assets/team/chioma.jpg';
-import chole from '../assets/team/chloe.jpg';
 import doris from '../assets/team/doris.jpg';
-import jasmine from '../assets/team/jasmine.jpg';
 import simone from '../assets/team/simone.jpg';
-import jeanette from '../assets/team/jeanette.jpg';
+import anngelene from '../assets/team/anngelene.jpg';
+import sarni from '../assets/team/sarni.jpg';
 
 // about page img imports
 import aboutHeroBg from '../assets/about-bg.jpg';
@@ -63,7 +62,6 @@ const docImg3Wrap = document.querySelector('.doc-img3');
 const docImg4Wrap = document.querySelector('.doc-img4');
 const docImg5Wrap = document.querySelector('.doc-img5');
 const docImg6Wrap = document.querySelector('.doc-img6');
-const docImg7Wrap = document.querySelector('.doc-img7');
 
 // contact page imgs
 const contactBgWrap = document.querySelector('.bg-img-wrap');
@@ -91,21 +89,18 @@ const loadImgAssets = () => {
 	const doc2ImgTemplate = `
     <img class="about-section-bg" src="${chioma}" alt="" />
   `;
-	// const doc3ImgTemplate = `
-	//   <img class="about-section-bg" src="${chole}" alt="" />
-	// `;
-	const doc4ImgTemplate = `
-    <img class="about-section-bg" src="${doris}" alt="" />
-  `;
-	const doc5ImgTemplate = `
-	  <img class="about-section-bg" src="${jasmine}" alt="" />
+	const doc3ImgTemplate = `
+	  <img class="about-section-bg" src="${doris}" alt="" />
 	`;
-	const doc6ImgTemplate = `
+	const doc4ImgTemplate = `
     <img class="about-section-bg" src="${simone}" alt="" />
   `;
-	// const doc7ImgTemplate = `
-	//   <img class="about-section-bg" src="${jeanette}" alt="" />
-	// `;
+	const doc5ImgTemplate = `
+	  <img class="about-section-bg" src="${anngelene}" alt="" />
+	`;
+	const doc6ImgTemplate = `
+	  <img class="about-section-bg" src="${sarni}" alt="" />
+	`;
 
 	const contactBgTemplate = `
     <img class="contact-bg" src="${feedbackImg}" alt="" />
@@ -122,6 +117,7 @@ const loadImgAssets = () => {
 	if (docImg1Wrap && docImg2Wrap && docImg4Wrap && docImg5Wrap && docImg6Wrap) {
 		docImg1Wrap.innerHTML += doc1ImgTemplate;
 		docImg2Wrap.innerHTML += doc2ImgTemplate;
+		docImg3Wrap.innerHTML += doc3ImgTemplate;
 		docImg4Wrap.innerHTML += doc4ImgTemplate;
 		docImg5Wrap.innerHTML += doc5ImgTemplate;
 		docImg6Wrap.innerHTML += doc6ImgTemplate;
