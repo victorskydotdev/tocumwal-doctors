@@ -1,0 +1,121 @@
+@use "../base/utils" as utils;
+@use "../base/variables" as var;
+@use "../components/buttons" as btn;
+
+.doctor-section {
+  width: 95%;
+  margin: 0 auto 7em;
+  padding: 8em 0;
+  background: #f7f7f7;
+  border-radius: 30px;
+  box-shadow: 10px 10px 40px 5px rgba(0, 0, 0, 0.101);
+
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+
+    .sticker {
+      @include utils.sticker();
+      position: absolute;
+    }
+
+    .sticker--professional {
+      left: 5%;
+      width: fit-content;
+      top: 10%;
+      height: fit-content;
+    }
+
+    .sticker--experienced {
+      right: 0;
+      width: fit-content;
+      bottom: 30%;
+      height: fit-content;
+      transform: rotate(10deg);
+    }
+
+    .doctor-photo {
+      height: 190px;
+      width: 180px;
+      border-radius: 20px;
+      background: var.$light;
+      position: absolute;
+      box-shadow: 10px 10px 30px 0 rgba(0, 0, 0, 0.164);
+      overflow: hidden;
+
+      .img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      &:nth-child(1) {
+        left: 0;
+        top: 50%;
+        transform: rotate(10deg);
+
+        .img {
+          transform: rotate(-5deg);
+          object-position: top;
+        }
+      }
+
+      &:nth-child(2) {
+        right: 0;
+        top: 0%;
+        transform: rotate(3deg);
+
+        .img {
+          transform: rotate(-5deg) scale(1.2);
+          object-position: top;
+        }
+      }
+    }
+
+    .doctor-content {
+      text-align: center;
+
+      .eyebrow {
+        @include utils.eyebrow();
+      }
+
+      .heading {
+        @include utils.body-heading();
+      }
+
+      p {
+        @include utils.body-text();
+        max-width: 600px;
+        margin: 0 auto;
+
+        &:nth-child(4) {
+          margin-bottom: 1em;
+        }
+
+        &:nth-child(5) {
+          margin-bottom: 1em;
+        }
+
+        &:nth-child(6) {
+          margin-bottom: 1em;
+        }
+      }
+
+      .doctor-lead {
+        margin-bottom: 1em;
+        font-style: italic;
+        font-weight: 600;
+      }
+
+      .btn {
+        @include btn.btn-mixin();
+
+        & {
+          margin-top: 2em;
+          background: var.$dark;
+        }
+      }
+    }
+  }
+}

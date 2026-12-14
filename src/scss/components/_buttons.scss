@@ -1,11 +1,24 @@
-@use '../base/variables' as *;
+@use "../base/variables" as *;
+@use "../base/fonts" as font;
 
 @mixin btn-mixin() {
-	background: $accent-color;
-	padding: 1em 1em;
-	border-radius: 10px;
-	color: $light;
-	display: inline-block;
-	text-transform: capitalize;
-	font-weight: 500;
+  background: $accent-color;
+  padding: 1em 1em;
+  border-radius: 10px;
+  color: $light;
+  display: inline-block;
+  text-transform: capitalize;
+  font-weight: 500;
+  border: none;
+
+  @include font.sora(600);
+
+  & {
+    transition: all ease 100ms;
+  }
+
+  &:hover {
+    transform: translateY(-4%) scale(1.01);
+    box-shadow: 0 10px 20px 0 rgba(0, 82, 80, 0.143);
+  }
 }

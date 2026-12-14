@@ -1,352 +1,385 @@
-@use '../base/breakpoints' as *;
-@use '../base/fonts' as *;
-@use '../base/variables' as *;
-@use '../components/buttons' as *;
+@use "../base/breakpoints" as *;
+@use "../base/fonts" as *;
+@use "../base/variables" as *;
+@use "../components/buttons" as *;
 
 li {
-	list-style: none;
+  list-style: none;
 }
 
 .header-nav {
-	margin-bottom: 1em;
+  margin-bottom: 1em;
 
-	.nav-container {
-		// top nav styles property/values
-		.top-nav {
-			display: flex;
-			width: 85%;
-			margin: 0 auto;
-			justify-content: space-between;
-			align-items: center;
-			padding: 1em 0;
+  .nav-container {
+    // top nav styles property/values
+    .top-nav {
+      display: flex;
+      width: 85%;
+      margin: 0 auto;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1em 0;
 
-			.button-wrap {
-				.pop-menu-btn {
-					background: transparent;
-					border: none;
-					cursor: pointer;
+      .button-wrap {
+        .pop-menu-btn {
+          background: transparent;
+          border: none;
+          cursor: pointer;
 
-					img {
-						width: 40px;
-					}
-				}
-			}
+          img {
+            width: 40px;
+          }
+        }
+      }
 
-			.top-links {
-				display: flex;
-				gap: 2em;
+      .top-links {
+        display: flex;
+        gap: 2em;
 
-				li {
-					display: flex;
-					align-items: center;
-					gap: 1em;
-					// background: teal;
+        li {
+          display: flex;
+          align-items: center;
+          gap: 1em;
+          // background: teal;
 
-					span {
-						display: display;
-						align-items: center;
-						justify-content: center;
-						height: 35px;
-						width: 35px;
-						// background: orange;
+          span {
+            display: display;
+            align-items: center;
+            justify-content: center;
+            height: 35px;
+            width: 35px;
+            // background: orange;
 
-						img {
-							width: 30px;
-							display: inline-block;
+            img {
+              width: 30px;
+              display: inline-block;
 
-							object-fit: contain;
-						}
-					}
+              object-fit: contain;
+            }
+          }
 
-					.link-text {
-						display: grid;
-						gap: -2em;
+          .link-text {
+            display: grid;
+            gap: -2em;
 
-						p {
-							color: $dark;
-							font-size: 13px;
-						}
+            p {
+              color: $dark;
+              font-size: 13px;
+            }
 
-						.top-nav-link {
-							color: $accent-color;
-							font-size: 14px;
-						}
-					}
+            .top-nav-link {
+              color: $accent-color;
+              font-size: 14px;
+            }
+          }
 
-					&:nth-child(1) {
-						span {
-							margin-top: -0.7em;
-							margin-right: -0.1em;
+          &:nth-child(1) {
+            span {
+              margin-top: -0.7em;
+              margin-right: -0.1em;
 
-							img {
-								width: 52px;
-							}
-						}
-					}
-					&:nth-child(2) {
-						span {
-							margin-right: -0.7em;
+              img {
+                width: 52px;
+              }
+            }
+          }
+          &:nth-child(2) {
+            span {
+              margin-right: -0.7em;
 
-							img {
-								width: 35px;
-							}
-						}
-					}
-					&:nth-child(3) {
-						span {
-							margin-right: -1em;
-							img {
-								width: 30px;
-							}
-						}
-					}
-				}
-			}
+              img {
+                width: 35px;
+              }
+            }
+          }
+          &:nth-child(3) {
+            span {
+              margin-right: -1em;
+              img {
+                width: 30px;
+              }
+            }
+          }
+        }
+      }
 
-			@media screen and (max-width: 62em) {
-				background: red;
-				display: none;
-			}
-		}
-		// end of top nav styles
+      @media screen and (max-width: 62em) {
+        background: red;
+        display: none;
+      }
+    }
+    // end of top nav styles
 
-		// main navbar
-		.wrapper {
-			background: $dark;
-			width: 98%;
-			margin: 0 auto;
-			display: flex;
-			justify-content: space-between;
-			align-items: center;
-			border-radius: 15px;
-			padding: 1em 4em;
-			transition: all 1000ms ease;
+    // main navbar
+    .wrapper {
+      background: $dark;
+      width: 98%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 15px;
+      padding: 1em 4em;
+      transition: all 1000ms ease;
 
-			.brand-logo {
-				.logo-wrap {
-					.logo {
-						width: 150px;
-					}
-				}
-			}
+      .brand-logo {
+        .logo-wrap {
+          .logo {
+            width: 150px;
+          }
+        }
+      }
 
-			.wrap {
-				display: flex;
-				gap: 4em;
-				align-items: center;
+      .wrap {
+        display: flex;
+        gap: 4em;
+        align-items: center;
 
-				.nav-links {
-					display: flex;
-					gap: 3em;
-					align-items: center;
+        .nav-links {
+          display: flex;
+          gap: 3em;
+          align-items: center;
 
-					.link {
-						a {
-							color: $light;
-							font-size: $font-size;
+          .link {
+            a {
+              color: $light;
+              font-size: $font-size;
 
-							.link-text {
-								font-size: $font-size;
-							}
-						}
-					}
+              .link-text {
+                font-size: $font-size;
+              }
+            }
+          }
 
-					#dropdown-wrap {
-						position: relative;
+          .adhd-link {
+            position: relative;
 
-						#dropdown-link-btn {
-							cursor: pointer;
-						}
+            &::after {
+              content: "";
+              position: absolute;
+              height: 10px;
+              width: 10px;
+              background: orange;
+              border-radius: 50%;
+              top: 0;
+              left: -10px;
+              animation: pulse 1000ms infinite linear;
+            }
+          }
 
-						.patient-info-dropdown {
-							position: absolute;
+          @keyframes pulse {
+            0%,
+            100% {
+              transform: scale(1.0123);
+            }
 
-							padding: 2em;
-							z-index: 4;
-							display: grid;
-							gap: 1em;
-							border-radius: 1em;
-							left: 0;
-							margin-top: 1em;
+            50% {
+              transform: scale(0);
+            }
+          }
 
-							li {
-								position: relative;
-								z-index: 1;
-								opacity: 0;
-								visibility: hidden;
+          #dropdown-wrap {
+            position: relative;
 
-								.patient-info-btn {
-									white-space: nowrap;
-									background: transparent;
-									border: none;
-									color: $light;
-									font-weight: 500;
-									cursor: pointer;
-								}
-							}
+            #dropdown-link-btn {
+              cursor: pointer;
+            }
 
-							&::after {
-								content: '';
-								position: absolute;
-								inset: 0;
-								background: $dark;
-								transform: scale(1, 0);
-								transition: all 700ms ease-in;
-								transform-origin: top;
-							}
-						}
-					}
-				}
+            .patient-info-dropdown {
+              position: absolute;
 
-				.btn-wrap {
-					.btn {
-						@include btn-mixin();
-					}
-				}
+              padding: 2em;
+              z-index: 4;
+              display: grid;
+              gap: 1em;
+              border-radius: 1em;
+              left: 0;
+              margin-top: 1em;
 
-				.close-btn {
-					display: none;
-				}
+              li {
+                position: relative;
+                z-index: 1;
+                opacity: 0;
+                visibility: hidden;
 
-				.hamburger {
-					display: none;
-				}
-			}
-		}
+                .patient-info-btn {
+                  white-space: nowrap;
+                  background: transparent;
+                  border: none;
+                  color: $light;
+                  font-weight: 500;
+                  cursor: pointer;
+                }
+              }
 
-		@media screen and (max-width: 62em) {
-			display: flex;
-			align-items: center;
-			position: relative;
+              &::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: $dark;
+                transform: scale(1, 0);
+                transition: all 700ms ease-in;
+                transform-origin: top;
+              }
+            }
+          }
+        }
 
-			.wrapper {
-				padding: 1.5em;
-				margin-top: 0.5em;
+        .btn-wrap {
+          .btn {
+            @include btn-mixin();
+          }
+        }
 
-				.wrap {
-					display: flex;
-					align-items: center;
-					justify-content: center;
-					background: orange;
+        .close-btn {
+          display: none;
+        }
 
-					.nav-links {
-						display: grid;
-						gap: 1.8em;
-						justify-content: center;
-						text-align: center;
+        .hamburger {
+          display: none;
+        }
+      }
+    }
 
-						position: absolute;
-						top: 105%;
-						right: 1%;
-						transform: translateY(-150%);
-						transition: transform 1000ms ease;
-						background: $dark;
-						border-radius: 20px;
-						width: 40%;
-						padding: 3em 2em;
-						z-index: 10;
+    @media screen and (max-width: 62em) {
+      display: flex;
+      align-items: center;
+      position: relative;
 
-						#dropdown-wrap {
-							// background: red;
+      .wrapper {
+        padding: 1.5em;
+        margin-top: 0.5em;
 
-							.patient-info-dropdown {
-								// background: red !important;
-								position: fixed;
-								width: 100%;
+        .wrap {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: orange;
 
-								&::after {
-									// background: $dark;
-								}
-							}
-						}
-					}
-				}
+          .nav-links {
+            display: grid;
+            gap: 1.8em;
+            justify-content: center;
+            text-align: center;
 
-				.btn-wrap {
-					display: none;
-				}
+            position: absolute;
+            top: 105%;
+            right: 1%;
+            transform: translateY(-150%);
+            transition: transform 1000ms ease;
+            background: $dark;
+            border-radius: 20px;
+            width: 40%;
+            padding: 3em 2em;
+            z-index: 10;
 
-				.hamburger {
-					position: absolute;
-					right: 6%;
-					top: 55%;
-					transform: translateY(-60%);
-					cursor: pointer;
-					display: block !important;
-					background: $dark;
-					height: 40px;
-					width: 40px;
-					z-index: 11;
-					border-radius: 10px;
-					border: 2px solid $light;
+            .adhd-link {
+              &::after {
+                left: 30%;
+              }
+            }
 
-					.fa-solid {
-						color: $light;
-						font-size: 1.5rem;
-					}
-				}
-			}
-		}
+            #dropdown-wrap {
+              // background: red;
 
-		@media screen and (max-width: 43em) {
-			.wrapper {
-				.wrap {
-					.nav-links {
-						width: 98%;
-						right: 1%;
-						display: grid;
-						gap: 1.8em;
-						justify-content: center;
-						text-align: center;
-					}
-				}
+              .patient-info-dropdown {
+                // background: red !important;
+                position: fixed;
+                width: 100%;
 
-				.btn-wrap {
-					display: none;
-				}
-			}
+                &::after {
+                  // background: $dark;
+                }
+              }
+            }
+          }
+        }
 
-			.hamburger {
-				right: 10%;
-			}
-		}
-	}
+        .btn-wrap {
+          display: none;
+        }
+
+        .hamburger {
+          position: absolute;
+          right: 6%;
+          top: 55%;
+          transform: translateY(-60%);
+          cursor: pointer;
+          display: block !important;
+          background: $dark;
+          height: 40px;
+          width: 40px;
+          z-index: 11;
+          border-radius: 10px;
+          border: 2px solid $light;
+
+          .fa-solid {
+            color: $light;
+            font-size: 1.5rem;
+          }
+        }
+      }
+    }
+
+    @media screen and (max-width: 43em) {
+      .wrapper {
+        .wrap {
+          .nav-links {
+            width: 98%;
+            right: 1%;
+            display: grid;
+            gap: 1.8em;
+            justify-content: center;
+            text-align: center;
+          }
+        }
+
+        .btn-wrap {
+          display: none;
+        }
+      }
+
+      .hamburger {
+        right: 10%;
+      }
+    }
+  }
 }
 
 .fixed-navbar {
-	position: fixed;
-	top: -10%;
-	left: 1%;
-	transform: translateY(90%) !important ;
-	transition: all 1000ms ease;
-	z-index: 4;
+  position: fixed;
+  top: -10%;
+  left: 1%;
+  transform: translateY(90%) !important ;
+  transition: all 1000ms ease;
+  z-index: 4;
 
-	@media screen and (max-width: 62em) {
-		transform: translateY(70%) !important;
-	}
+  @media screen and (max-width: 62em) {
+    transform: translateY(70%) !important;
+  }
 }
 
 .show-mobile-menu {
-	transform: translateY(0) !important;
+  transform: translateY(0) !important;
 }
 
 .isActive {
-	&::after {
-		content: '';
-		transform: scale(1, 1) !important;
-		transition: all 700ms ease-in !important;
-	}
+  &::after {
+    content: "";
+    transform: scale(1, 1) !important;
+    transition: all 700ms ease-in !important;
+  }
 }
 
 .show-dd-links {
-	opacity: 1 !important;
-	visibility: visible !important;
-	transition: all 700ms ease-in !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: all 700ms ease-in !important;
 }
 
 .z-index {
-	position: relative;
-	z-index: 2 !important;
+  position: relative;
+  z-index: 2 !important;
 }
 
 // https://share.google/aimode/iTlu9OPxNgZr2340A

@@ -1,90 +1,98 @@
-@import '../global/resets';
+@use "../global/resets";
 
-@import '../landing/site-intro-modal';
+@use "../landing/site-intro-modal";
 
-@import '../global/navbar';
-@import '../landing/hero-section';
+@use "../global/navbar";
+@use "../landing/hero-section";
 
-@import '../landing/bc-awareness-section';
+@use "../landing/bc-awareness-section";
 
-@import '../landing/services-info-slider';
-@import '../landing/health-solutions-section';
-@import '../landing/about-intro-section';
-@import '../landing/services-info-slider';
-@import '../landing/services-section';
-@import '../landing/services-slider-section';
+@use "../landing/services-info-slider";
+@use "../landing/health-solutions-section";
+@use "../landing/about-intro-section";
+// @use "../landing/services-info-slider";
+@use "../landing/services-section";
+@use "../landing/services-slider-section";
 
-@import '../landing/services-popup';
-@import '../custom-swiper-styles';
-@import '../landing/swiper-styles';
-@import '../landing/wart-ad-section';
-@import '../landing/appointment-section';
+@use "../landing/services-popup";
+@use "../custom-swiper-styles";
+@use "../landing/swiper-styles";
+@use "../landing/wart-ad-section";
+@use "../landing/appointment-section";
 
-@import '../landing/our-doctors-section';
-@import '../landing/blog-updates-section';
-@import '../landing/news-updates-section';
+@use "../landing/our-doctors-section";
+@use "../landing/blog-updates-section";
+@use "../landing/news-updates-section";
 
-@import '../landing//social-media-section';
+@use "../landing//social-media-section";
 
-@import '../about-page-styles/accordion-section';
+@use "../about-page-styles/accordion-section";
 // @import 'patient-feedback';
 // @import '../scss/landing/patient-feedback';
 // @import '../scss/landing/indi-flags-section';
-@import 'footer';
+@use "footer";
 
 // page transition and animation styles
-@import '../page-transition';
+@use "../page-transition";
 
 // modals
-@import '../bio-modal';
-@import '../patient-info';
-@import '../patient-info-styles/section-wrap';
-@import '../patient-info-styles/section3';
-@import '../patient-info-styles/faq-section';
-@import '../patient-info-styles/transfer-notice';
-@import '../patient-info-styles/practice-comms-pol';
-@import '../landing/feedback-form-modal';
-@import '../fixed-phone';
-@import '../exit-intent-modal';
-@import '../modals/navbar-menu-popout';
+@use "../bio-modal";
+@use "../patient-info";
+@use "../patient-info-styles/section-wrap";
+@use "../patient-info-styles/patient-info-third-section";
+@use "../patient-info-styles/faq-section";
+@use "../patient-info-styles/transfer-notice";
+@use "../patient-info-styles/practice-comms-pol";
+@use "../landing/feedback-form-modal";
+@use "../fixed-phone";
+@use "../exit-intent-modal";
+@use "../modals/navbar-menu-popout";
 
-@import '../announcement-styles/modal';
-@import '../modals/gallery-modal';
+@use "../announcement-styles/modal";
+@use "../modals/gallery-modal";
 // end of modals
 
 // contact page styles
-@import '../contact-page-styles/contact-form';
-@import '../contact-page-styles/contact-form-area';
+@use "../contact-page-styles/contact-form";
+@use "../contact-page-styles/contact-form-area";
 // end of contact page styles
 
 // about page styles
-@import '../about-page-styles/about-hero';
-@import '../about-page-styles/section2';
-@import '../about-page-styles/section3';
-@import '../about-page-styles/section4';
+@use "../about-page-styles/about-hero";
+@use "../about-page-styles/section2";
+@use "../about-page-styles/section3";
+@use "../about-page-styles/section4";
 
-@import '../terms-page-styles/terms';
+@use "../terms-page-styles/terms";
 
-@import '..//pricing-page-styles/pricing';
+@use "..//pricing-page-styles/pricing";
 
 // fees and billings styles
-@import '../fees-biling/fb-main';
-@import '../fees-biling/article';
+@use "../fees-biling/fb-main";
+@use "../fees-biling/article";
 
 // appointments page
-@import '../appointments-page-styles/app-main';
-@import '../appointments-page-styles/article';
+@use "../appointments-page-styles/app-main";
+@use "../appointments-page-styles/appointment-article";
 
 // blog styles
-@import '../blog-styles/blog-post-page';
-@import '../blog-styles/blog-page-hero';
-@import '../blog-styles/blog-articles-section';
+@use "../blog-styles/blog-post-page";
+@use "../blog-styles/blog-page-hero";
+@use "../blog-styles/blog-articles-section";
 
 // wart page styles
-@import '../wart/hero-section';
-@import '../wart/gp-section';
-@import '../wart/wart-category-section';
-@import '../wart/child-adult-section';
-@import '../wart/machine-section';
-@import '../wart/darma-section';
-@import '../wart/cta-section';
+@use "../wart/wart-hero-section";
+@use "../wart/gp-section";
+@use "../wart/wart-category-section";
+@use "../wart/child-adult-section";
+@use "../wart/machine-section";
+@use "../wart/darma-section";
+@use "../wart/cta-section";
+
+// adhd page
+@use "../adhd-styles/main-page-wrap";
+@use "../adhd-styles/adhd-hero";
+@use "../adhd-styles/doctor-section";
+@use "../adhd-styles/understanding-section";
+@use "../adhd-styles/journey-section";
+@use "../adhd-styles/adhd-cta-section";
