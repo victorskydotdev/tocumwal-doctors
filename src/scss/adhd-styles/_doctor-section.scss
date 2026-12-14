@@ -118,4 +118,40 @@
       }
     }
   }
+
+  @media screen and (max-width: 43em) {
+    .container {
+      .sticker {
+        display: none;
+      }
+
+      .doctor-photo {
+        .img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+        }
+
+        &:nth-child(1) {
+          display: none;
+
+          .img {
+            transform: rotate(-5deg);
+            object-position: top;
+          }
+        }
+
+        &:nth-child(2) {
+          top: -35%;
+          height: 140px;
+          width: 140px;
+
+          .img {
+            transform: rotate(-5deg) scale(1.2);
+            object-position: top;
+          }
+        }
+      }
+    }
+  }
 }

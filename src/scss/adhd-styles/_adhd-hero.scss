@@ -119,4 +119,34 @@
       }
     }
   }
+
+  @media screen and (max-width: 43em) {
+    .hero-badge {
+      // display: none;
+      left: 10%;
+      transform: rotate(-5deg);
+    }
+
+    .container {
+      .hero-copy {
+        .heading {
+          font-size: 37px;
+        }
+
+        .button-wrap {
+          display: grid;
+          text-align: center;
+          gap: 1em;
+        }
+      }
+
+      .hero-visual {
+        display: none;
+      }
+
+      .sticker--hero {
+        display: none;
+      }
+    }
+  }
 }

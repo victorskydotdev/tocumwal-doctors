@@ -4,7 +4,6 @@
 
 .adhd-cta-section {
   margin-bottom: 8em;
-
   position: relative;
 
   .cta-square {
@@ -25,6 +24,10 @@
       object-fit: contain;
       margin-right: -4px;
     }
+
+    @media screen and (max-width: 43em) {
+      display: none;
+    }
   }
 
   .container {
@@ -44,6 +47,9 @@
     }
 
     .cta-content {
+      position: relative;
+      z-index: 2;
+
       .eyebrow {
         @include utils.eyebrow();
       }
@@ -73,6 +79,26 @@
             background: transparent;
             border: 2px solid var.$light;
           }
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width: 43em) {
+    .container {
+      width: 90%;
+      padding: 2em;
+
+      .svg-ring {
+        position: absolute;
+        left: -65%;
+        bottom: 60%;
+      }
+
+      .cta-content {
+        .button-wrap {
+          display: grid;
+          justify-content: unset;
         }
       }
     }

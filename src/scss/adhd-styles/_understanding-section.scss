@@ -84,4 +84,20 @@
       }
     }
   }
+
+  @media screen and (max-width: 43em) {
+    .container {
+      .info-banner {
+        max-width: unset;
+        width: 100%;
+        display: grid;
+
+        .feature-icon {
+          width: 60px;
+          height: 60px;
+          border-radius: 15px;
+        }
+      }
+    }
+  }
 }
