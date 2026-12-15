@@ -9,6 +9,7 @@ li {
 
 .header-nav {
   margin-bottom: 1em;
+  // background: teal;
 
   .nav-container {
     // top nav styles property/values
@@ -153,6 +154,7 @@ li {
 
           .adhd-link {
             position: relative;
+            display: none !important;
 
             &::after {
               content: "";
@@ -273,11 +275,11 @@ li {
             padding: 3em 2em;
             z-index: 10;
 
-            .adhd-link {
-              &::after {
-                left: 30%;
-              }
-            }
+            // .adhd-link {
+            //   &::after {
+            //     left: 30%;
+            //   }
+            // }
 
             #dropdown-wrap {
               // background: red;
