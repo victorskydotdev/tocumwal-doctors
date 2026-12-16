@@ -59,7 +59,9 @@ import { sendSiteIntroEvent } from "./app/facebook/site-intro-event";
 import { animatePopup } from "./app/services-popup";
 import { displayAwarenessImgs } from "./app/landing/breast-cancer-awareness";
 
+// ADHD scripts
 import { renderPageAssets } from "./app/adhd/adhd-assets";
+import { showGroup } from "./app/adhd/services-slider";
 
 renderWartHeroImg();
 runIntersectionOb();
@@ -96,6 +98,7 @@ animatePopup();
 
 // adhd page assets function
 renderPageAssets();
+showGroup();
 
 const intializeScrollPosition = (e) => {
   const scrollPosition = 3000;

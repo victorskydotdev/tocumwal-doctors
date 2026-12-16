@@ -119,10 +119,44 @@
     }
   }
 
-  @media screen and (max-width: 43em) {
+  @media screen and (max-width: 62em) {
     .container {
       .sticker {
         display: none;
+      }
+
+      .doctor-photo {
+        height: 140px;
+        width: 140px;
+
+        &:nth-child(1) {
+          left: -10%;
+          top: 90%;
+          transform: rotate(10deg);
+        }
+
+        &:nth-child(2) {
+          right: 0;
+          top: -10%;
+          transform: rotate(3deg);
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width: 43em) {
+    .container {
+      // background: orange;
+      padding-top: 2em;
+      .sticker {
+        display: none;
+      }
+
+      .doctor-content {
+        .heading {
+          font-size: 36px;
+          line-height: 1.25;
+        }
       }
 
       .doctor-photo {
@@ -142,9 +176,11 @@
         }
 
         &:nth-child(2) {
-          top: -35%;
+          top: -20%;
           height: 140px;
           width: 140px;
+          left: 5%;
+          transform: rotate(0);
 
           .img {
             transform: rotate(-5deg) scale(1.2);

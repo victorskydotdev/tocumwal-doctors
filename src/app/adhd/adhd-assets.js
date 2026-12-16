@@ -2,8 +2,11 @@ import heroImg from "../../assets/adhd-assets/hero-img.jpg";
 import doc1 from "../../assets/adhd-assets/doc1.jpg";
 import doc2 from "../../assets/adhd-assets/doc2.jpg";
 
-import journeyImage from "../../assets/adhd-assets/image.jpg";
+import journeyImage from "../../assets/adhd-assets/happy-lady.jpg";
+import adhdImg from "../../assets/adhd-assets/adhd-img-icon.jpg";
 import badge from "../../assets/adhd-assets/badge.png";
+
+import locationImg from "../../assets/adhd-assets/location-img.jpg";
 
 // helper selector
 const $ = (id) => document.getElementById(id);
@@ -15,7 +18,9 @@ export const renderPageAssets = () => {
     !$("doctorImageLeft") &&
     !$("doctorImageRight") &&
     !$("journeyImageWrap") &&
-    !$("ctaBadge")
+    !$("infoCardImg") &&
+    !$("ctaBadge") &&
+    !$("locationImg")
   )
     return;
 
@@ -28,5 +33,9 @@ export const renderPageAssets = () => {
   $("journeyImageWrap").innerHTML =
     `<img src="${journeyImage}" alt="" class="img" />`;
 
+  $("infoCardImg").innerHTML = `<img src="${adhdImg}" alt="" class="img" />`;
+
   $("ctaBadge").innerHTML = `<img src="${badge}" alt="" class="img" />`;
+  $("locationImg").innerHTML =
+    `<img src="${locationImg}" alt="" class="img" />`;
 };

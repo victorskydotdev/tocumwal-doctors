@@ -12,15 +12,17 @@
   @include utils.background-color(0.3);
 
   .hero-badge {
-    height: 150px;
-    width: 150px;
+    height: 170px;
+    width: 170px;
     border-radius: 15px;
     background: var.$light;
     position: absolute;
-    left: 12%;
-    bottom: -12%;
+    right: 32%;
+    top: 20%;
     z-index: 2;
     box-shadow: 10px 10px 30px 0 rgba(0, 0, 0, 0.1);
+    transform: rotate(-3deg);
+    border-radius: 0 90px 90px 90px;
 
     .img {
       height: 100%;
@@ -116,36 +118,166 @@
 
       & {
         transform: rotate(-4deg);
+        display: none;
       }
     }
   }
 
-  @media screen and (max-width: 43em) {
+  // @media screen and (max-width: 43em) {
+  //   .hero-badge {
+  //     // display: none;
+  //     left: 10%;
+  //     transform: rotate(-5deg);
+  //   }
+
+  //   .container {
+  //     .hero-copy {
+  //       .heading {
+  //         font-size: 37px;
+  //       }
+
+  //       .button-wrap {
+  //         display: grid;
+  //         text-align: center;
+  //         gap: 1em;
+  //       }
+  //     }
+
+  //     .hero-visual {
+  //       display: none;
+  //     }
+
+  //     .sticker--hero {
+  //       display: none;
+  //     }
+  //   }
+  // }
+
+  /* ==========================================================
+     RESPONSIVE (added)
+     ========================================================== */
+
+  // ---------- Small laptop / tablet landscape: 1100px and below ----------
+  // Same side-by-side layout, just scaled down so the photo
+  // doesn't run into the text.
+  @media (max-width: 1100px) {
+    overflow-x: clip; // the photo is pushed past the edge with right: -20%
+
     .hero-badge {
-      // display: none;
-      left: 10%;
-      transform: rotate(-5deg);
+      height: 140px;
+      width: 140px;
+      right: 30%;
     }
 
     .container {
-      .hero-copy {
-        .heading {
-          font-size: 37px;
-        }
+      width: 88%;
 
-        .button-wrap {
-          display: grid;
-          text-align: center;
-          gap: 1em;
+      .hero-copy {
+        max-width: 480px;
+
+        .heading {
+          font-size: 42px;
         }
       }
 
       .hero-visual {
-        display: none;
+        right: -22%;
+
+        .hero-photo {
+          height: 480px;
+          width: 480px;
+        }
+
+        .hero-ring {
+          height: 500px;
+          width: 500px;
+        }
+      }
+    }
+  }
+
+  // ---------- Tablet portrait and mobile: 768px and below ----------
+  // Layout stacks: text first, photo underneath.
+  @media (max-width: 768px) {
+    height: auto; // let the content decide the height
+    min-height: 100vh;
+    overflow-x: clip;
+    margin-bottom: 2em;
+
+    .hero-badge {
+      height: 100px;
+      width: 100px;
+      right: 6%;
+      top: 3%;
+      border-radius: 0 60px 60px 60px;
+    }
+
+    .container {
+      width: 90%;
+      height: auto;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2.5em;
+      padding: 7em 0 3em; // top space clears the badge/header
+
+      .hero-copy {
+        max-width: 100%;
+        margin-top: 0; // the -7% pull-up is only for the desktop layout
+
+        .heading {
+          font-size: 36px;
+          line-height: 1.25;
+        }
+
+        .button-wrap {
+          display: grid;
+          gap: 0.75em;
+          text-align: center;
+        }
       }
 
-      .sticker--hero {
+      .hero-visual {
+        position: relative; // back in normal flow, under the text
+        right: auto;
+        align-self: center;
+        width: 300px;
+        height: 300px;
+        max-width: 100%;
         display: none;
+
+        .hero-photo {
+          height: 280px;
+          width: 280px;
+        }
+
+        .hero-ring {
+          height: 300px;
+          width: 300px;
+        }
+      }
+    }
+  }
+
+  // ---------- Small phones: 400px and below ----------
+  @media (max-width: 400px) {
+    .container {
+      .hero-copy .heading {
+        font-size: 32px;
+      }
+
+      .hero-visual {
+        width: 250px;
+        height: 250px;
+
+        .hero-photo {
+          height: 230px;
+          width: 230px;
+        }
+
+        .hero-ring {
+          height: 250px;
+          width: 250px;
+        }
       }
     }
   }

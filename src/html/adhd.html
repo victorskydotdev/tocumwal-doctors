@@ -130,8 +130,9 @@
     <!-- google fonts -->
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=favorite,bolt,psychology"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=favorite,bolt,psychology,chevron_left,chevron_right,priority,cardiology,location_on"
     />
+    <!-- end of google fonts -->
   </head>
   <body>
     <!-- navigation bar section -->
@@ -142,14 +143,27 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <span class="eyebrow">ADHD Care in Tocumwal</span>
-            <h1 class="heading">
-              ADHD Assessment, Treatment, and Care close to you
-            </h1>
+            <h1 class="heading">ADHD Assessment, and Management Clinic</h1>
             <p class="subtext">
-              Taking the next step towards understanding ADHD starts with the
-              right conversation. Dr Emeka Ike, an ADHD Endorsed Prescriber at
-              Doctors@Tocumwal, offers a pathway for people seeking assessment
-              and support.
+              Comprehensive care for children, adolescents and adults.
+            </p>
+
+            <p class="subtext">
+              Dr Emeka Ike, a NSW GP Endorsed ADHD Prescriber at
+              Doctors@Tocumwal, provides ADHD assessment, diagnosis, treatment
+              and ongoing management for children aged six years and above,
+              adolescents and adults.
+            </p>
+
+            <p class="subtext">
+              We welcome patients from New South Wales, Victoria and other
+              Australian states and territories.
+            </p>
+
+            <p class="subtext">
+              Initial assessments are conducted in person at our Tocumwal
+              clinic, with follow-up telehealth consultations available for
+              eligible patients.
             </p>
 
             <div class="button-wrap">
@@ -261,11 +275,8 @@
             </a>
           </div>
         </div>
-
-        <div className="endorsement">
-          <!-- <img src="" alt="AADPA endorsement badge" /> -->
-        </div>
       </section>
+      <!-- end of doctor's section -->
 
       <section class="section understanding-section" id="understanding">
         <div class="container">
@@ -273,6 +284,7 @@
 
           <div class="section-intro">
             <h2 class="heading">ADHD is more than difficulty concentrating.</h2>
+
             <p class="subtext">
               Attention Deficit Hyperactivity Disorder (ADHD) is a
               neurodevelopmental condition that can influence how people
@@ -340,7 +352,7 @@
                 </svg>
               </span>
 
-              <h3>Organization</h3>
+              <h3>Organisation</h3>
               <p>Trouble planning, prioritising or finishing things.</p>
             </article>
 
@@ -387,14 +399,20 @@
               <span class="material-symbols-outlined"> favorite </span>
             </span>
 
-            <p>
-              Its presentation varies between individuals.
-              <strong>
-                ADHD can affect children, adolescents and adults
-              </strong>
-              , and recognising its signs can be an important step towards
-              seeking appropriate support.
-            </p>
+            <div class="wrap">
+              <p>
+                ADHD presents differently in different people. Some individuals
+                experience difficulties primarily with attention, while others
+                experience hyperactivity, impulsivity or a combination of these.
+              </p>
+
+              <p>
+                Similar symptoms can also occur with other health conditions. A
+                comprehensive clinical assessment is important to determine
+                whether ADHD or another condition may be contributing to these
+                difficulties.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -416,49 +434,394 @@
                 <span class="feature-icon">
                   <span class="material-symbols-outlined"> psychology </span>
                 </span>
-                <p>
-                  An <strong>ADULT</strong> who has experienced persistent
-                  difficulties with attention, organization or completing tasks.
-                </p>
+
+                <div class="wrapper">
+                  <h4 class="">Adults</h4>
+
+                  <p>
+                    Adults experiencing persistent difficulties with attention,
+                    organisation, time management, impulsivity or everyday
+                    functioning.
+                  </p>
+                </div>
               </article>
+
               <article class="journey-card" key="{index}">
                 <span class="feature-icon">
                   <span class="material-symbols-outlined"> psychology </span>
                 </span>
-                <p>
-                  A <strong>PARENT</strong> concerned about their child's
-                  attention, behavior or development.
-                </p>
+
+                <div class="wrapper">
+                  <h4 class="">Adolescents</h4>
+
+                  <p>
+                    Young people experiencing difficulties with learning, school
+                    performance, attention, relationships or behaviour.
+                  </p>
+                </div>
               </article>
+
               <article class="journey-card" key="{index}">
                 <span class="feature-icon">
                   <span class="material-symbols-outlined"> psychology </span>
                 </span>
-                <p>
-                  Someone who has
-                  <strong>PREVIOUSLY BEEN DIAGNOSED</strong> with ADHD and needs
-                  ongoing medical support.
-                </p>
+
+                <div class="wrapper">
+                  <h4 class="">Children aged six years and above</h4>
+
+                  <p>
+                    Parents concerned about their child's attention,
+                    impulsivity, activity levels, learning or everyday
+                    functioning.
+                  </p>
+                </div>
               </article>
+
               <article class="journey-card" key="{index}">
                 <span class="feature-icon">
                   <span class="material-symbols-outlined"> psychology </span>
                 </span>
-                <p>
-                  Someone <strong>EXPLORING</strong> whether ADHD could explain
-                  certain challenges in everyday life.
-                </p>
+
+                <div class="wrapper">
+                  <h4 class="">Patients with an existing ADHD diagnosis</h4>
+
+                  <p>
+                    Individuals seeking a review of their current treatment,
+                    medication management or ongoing medical support.
+                  </p>
+                </div>
               </article>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="regions section" style="display: none">
-        <div className="container regions-inner">
-          <h2>Accessible ADHD Care Across the Riverina &amp; Murray Regions</h2>
+      <!-- services section starts here -->
+      <div class="adhd-services-section">
+        <div class="container">
+          <div class="heading-wrap">
+            <span class="eyebrow">Services</span>
+            <h2 class="heading">Our ADHD services</h2>
+            <p class="subtext">
+              At Docotrs@Tocumwal, we provide individualised ADHD care, from
+              initial assessment through to ongoing management
+            </p>
+          </div>
+          <!-- end of heading wrap/content -->
+
+          <div class="services-flex active">
+            <!-- services group -->
+            <div class="services-layer-wrap" data-key="services-layer">
+              <div
+                class="services-group"
+                id="servicesGroup"
+                data-group="group1"
+              >
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Comprehensive ADHD assessment and diagnosis
+                  </p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Assessment of coexisting mental and physical health
+                    conditions
+                  </p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">Review of existing ADHD diagnoses</p>
+
+                  <div class="service-img" id="serviceImg"></div>
+                </div>
+              </div>
+
+              <div
+                class="services-group"
+                id="servicesGroup2"
+                data-group="group2"
+              >
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">Individualised treatment planning</p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Medication initiation where clinically appropriate
+                  </p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Medication adjustment and monitoring
+                  </p>
+
+                  <div class="service-img" id="serviceImg"></div>
+                </div>
+              </div>
+
+              <div
+                class="services-group"
+                id="servicesGroup3"
+                data-group="group3"
+              >
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Education and non-medication management strategies
+                  </p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">Ongoing ADHD care and follow-up</p>
+                </div>
+
+                <div class="content">
+                  <span class="service-icon">
+                    <span class="material-symbols-outlined"> priority </span>
+                  </span>
+
+                  <p class="service-text">
+                    Telehealth follow-up for eligible patients
+                  </p>
+
+                  <div class="service-img" id="serviceImg"></div>
+                </div>
+              </div>
+
+              <div class="nav-buttons-wrap">
+                <button class="btn-left" id="btnLeft">
+                  <span class="material-symbols-outlined"> chevron_left </span>
+                </button>
+                <button class="btn-right" id="btnRight">
+                  <span class="material-symbols-outlined"> chevron_right </span>
+                </button>
+              </div>
+
+              <div class="nav-dots">
+                <div class="nav-dot" data-dot="1"></div>
+                <div class="nav-dot" data-dot="2"></div>
+                <div class="nav-dot" data-dot="3"></div>
+              </div>
+            </div>
+            <!-- end of services group -->
+
+            <!-- services dynamic info wrap -->
+            <div class="services-info-wrap">
+              <div class="info-card" id="infoCardImg"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-info-banner">
+          <p class="banner-text">
+            Where additional specialist input is required, appropriate referrals
+            will be discussed as part of your care.
+          </p>
+
+          <a
+            href="https://onlineappts3.medi2apps.com/Appointments/Doctors%20@%20Tocumwal?app=1"
+            target="_blank"
+            class="btn-link"
+            >Book an appointment now</a
+          >
+        </div>
+      </div>
+
+      <!-- assessment journey process -->
+      <section class="assessment-journey-section">
+        <div class="container">
+          <div class="heading-wrap">
+            <span class="eyebrow">Assessment journey</span>
+            <h2 class="heading">Your ADHD Assessment Journey</h2>
+            <p class="subtext">
+              ADHD assessment and management require an individualised clinical
+              approach. Depending on your circumstances, the process may
+              involve:
+            </p>
+          </div>
+
+          <div class="assessment-content-wrap">
+            <div class="content-wrap">
+              <span class="assessment-icon">
+                <!-- <span class="material-symbols-outlined"> cardiology </span> -->
+                1
+              </span>
+
+              <div class="text-wrap">
+                <h4 class="">Initial Consultation</h4>
+                <p class="text">
+                  An in-person appointment to discuss your concerns, medical
+                  history, symptoms and suitability for a comprehensive ADHD
+                  assessment.
+                </p>
+              </div>
+            </div>
+            <div class="content-wrap">
+              <span class="assessment-icon">
+                <!-- <span class="material-symbols-outlined"> cardiology </span> -->
+                2
+              </span>
+
+              <div class="text-wrap">
+                <h4 class="">Comprehensive Assessment</h4>
+                <p class="text">
+                  A detailed review of your developmental history, symptoms,
+                  everyday functioning, relevant questionnaires and information
+                  from family members or other informants where appropriate.
+                </p>
+              </div>
+            </div>
+            <div class="content-wrap">
+              <span class="assessment-icon">
+                <!-- <span class="material-symbols-outlined"> cardiology </span> -->
+                3
+              </span>
+
+              <div class="text-wrap">
+                <h4 class="">Diagnosis and Discussion</h4>
+                <p class="text">
+                  Your assessment findings are reviewed and discussed with you,
+                  including whether you meet the diagnostic criteria for ADHD
+                  and whether other conditions may be contributing.
+                </p>
+              </div>
+            </div>
+            <div class="content-wrap">
+              <span class="assessment-icon">
+                <!-- <span class="material-symbols-outlined"> cardiology </span> -->
+                4
+              </span>
+
+              <div class="text-wrap">
+                <h4 class="">Individualised Treatment Plan</h4>
+                <p class="text">
+                  Treatment options may include education, lifestyle strategies,
+                  psychological support and medication where clinically
+                  appropriate.
+                </p>
+              </div>
+            </div>
+            <div class="content-wrap">
+              <span class="assessment-icon">
+                <!-- <span class="material-symbols-outlined"> cardiology </span> -->
+                5
+              </span>
+
+              <div class="text-wrap">
+                <h4 class="">Ongoing Care</h4>
+                <p class="text">
+                  Regular follow-up appointments to monitor treatment response,
+                  medication tolerability, physical health and overall
+                  wellbeing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bottom-info-wrap">
+            <div class="icon">
+              <span class="material-symbols-outlined"> psychology </span>
+            </div>
+
+            <div class="rounded"></div>
+
+            <div class="text-wrap">
+              <h4 class="heading">Important Information</h4>
+              <p class="text">
+                ADHD assessment may require several appointments. A diagnosis or
+                medication prescription is not guaranteed and will depend on the
+                clinical findings.Treatment recommendations take into
+                consideration each patient's medical history, individual
+                clinical needs, potential benefits, risks and contraindications.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
+
+      <!-- regions and interstate layout section -->
+      <section class="regions section">
+        <div class="container regions-inner">
+          <div class="heading-wrap">
+            <h2>
+              Accessible ADHD Care Across the Riverina &amp; Murray Regions
+            </h2>
+
+            <div class="location-img" id="locationImg"></div>
+          </div>
+
+          <div class="text-wrap">
+            <div class="icon">
+              <span class="material-symbols-outlined"> location_on </span>
+            </div>
+
+            <p class="text">
+              Located on the NSW–Victorian border, Doctors@Tocumwal welcomes
+              patients from New South Wales, Victoria and other Australian
+              states and territories.
+            </p>
+
+            <p class="text">
+              As a NSW GP Endorsed ADHD Prescriber practising from an accredited
+              NSW general practice, Dr Emeka Ike can provide ADHD assessment,
+              diagnosis and treatment, including medication initiation where
+              clinically appropriate and authorised.
+            </p>
+
+            <p class="text">
+              Initial ADHD assessments are conducted in person at our Tocumwal
+              clinic.
+            </p>
+
+            <p class="text">
+              Follow-up telehealth consultations may be available for eligible
+              patients once an ongoing clinical relationship has been
+              established.
+            </p>
+
+            <p class="text">
+              Interstate prescribing and medication dispensing arrangements are
+              subject to applicable state and territory regulations. Our team
+              can discuss these arrangements with you before commencing
+              treatment.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- end of regions and interstate section -->
 
       <section class="section adhd-cta-section" id="contact">
         <div class="cta-square" id="ctaBadge"></div>
@@ -502,12 +865,18 @@
             <span class="eyebrow">Ready when you are</span>
             <h2>Let&apos;s talk about ADHD.</h2>
             <p>
-              If you have questions about ADHD assessment or management, Dr
-              Emeka Ike and the team at Doctors@Tocumwal welcome your enquiries.
+              Whether you are seeking an assessment for yourself, concerned
+              about your child or looking for ongoing support following an
+              existing ADHD diagnosis, we are here to help you understand your
+              options.
             </p>
             <p>
-              Contact our practice to discuss the service and determine the
-              appropriate appointment.
+              We welcome patients from NSW, Victoria and other Australian states
+              and territories.
+            </p>
+            <p>
+              Contact Doctors@Tocumwal to discuss your needs and arrange an
+              initial ADHD consultation.
             </p>
 
             <div class="button-wrap button-row--center">

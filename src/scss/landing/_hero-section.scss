@@ -8,8 +8,10 @@
   height: 90vh;
   background: $bg-color;
   @include breakpoints();
-  border-radius: 10px;
+  // border-radius: 10px;
   position: relative;
+  width: 100%;
+  // @include background-color(0.3);
 
   .container {
     display: flex;
