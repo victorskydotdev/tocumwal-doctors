@@ -61,7 +61,7 @@ import { displayAwarenessImgs } from "./app/landing/breast-cancer-awareness";
 
 // ADHD scripts
 import { renderPageAssets } from "./app/adhd/adhd-assets";
-import { showGroup } from "./app/adhd/services-slider";
+import { initializeServicesSlider } from "./app/adhd/services-slider";
 
 renderWartHeroImg();
 runIntersectionOb();
@@ -98,7 +98,7 @@ animatePopup();
 
 // adhd page assets function
 renderPageAssets();
-showGroup();
+initializeServicesSlider();
 
 const intializeScrollPosition = (e) => {
   const scrollPosition = 3000;
