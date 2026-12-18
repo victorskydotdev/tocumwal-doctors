@@ -40,7 +40,7 @@ exports.handler = async (event, context) => {
           },
         },
       ],
-      test_event_code: "TEST168",
+      // test_event_code: "TEST168",
     };
 
     const accessToken = process.env.OVARIAN_EVENT_ACCESS_TOKEN;

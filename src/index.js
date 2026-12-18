@@ -90,8 +90,9 @@ triggerExitIntent();
 renderBlogPost();
 renderBlogArticlesOnBlogPage();
 
+// invoking the Facebook Tracking frontend code, which will in turn, trigger the CAPI serverless functions code for the specific event we are trying to track
 sendEventData();
-sendOvarianEvent();
+// sendOvarianEvent(); turning off this event cos it is problematic for Meta due to its perceived info sensitivity
 sendSiteIntroEvent();
 
 animatePopup();
