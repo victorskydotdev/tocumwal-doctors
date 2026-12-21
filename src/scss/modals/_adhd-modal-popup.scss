@@ -1,0 +1,12 @@
+.adhd-modal-popup {
+  position: fixed;
+  bottom: 2%;
+  left: 5%;
+  background: orange;
+  height: 150px;
+  width: 250px;
+  border-radius: 15px;
+  z-index: 6;
+  transform: translateY(150%);
+  transition: transform 1000ms ease-in;
+}

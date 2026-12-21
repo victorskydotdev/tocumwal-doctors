@@ -9,48 +9,79 @@
   width: 100%;
   z-index: 5;
   padding: 1em;
-  background: rgba(0, 0, 0, 0.692);
+  background: rgba(0, 0, 0, 0.191);
+  backdrop-filter: blur(10px);
   transition: transform 1000ms ease;
-  transform: translateX(-100%);
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   .container {
     background: $light;
-    width: 500px;
+    width: 40%;
     height: 400px;
     border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: translateX(-110%);
+    opacity: 0;
     transition:
       transform 1500ms cubic-bezier(0.19, 1, 0.22, 1),
       opacity 1500ms cubic-bezier(0.19, 1, 0.22, 1);
-    box-shadow: $shadow;
+    position: relative;
+    overflow: hidden;
 
-    // .info-heading {
-    // 	.will-animate {
-    // 		opacity: 0;
-    // 		transition: 1000ms cubic-bezier(0.19, 1, 0.22, 1);
-    // 		visibility: hidden;
-    // 	}
-    // }
+    .img-wrapper {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.57);
+    }
+
+    svg {
+      position: absolute;
+      z-index: 1;
+      left: -30%;
+      top: 40%;
+
+      @media screen and (max-width: 43em) {
+        left: -60%;
+      }
+    }
 
     .text-area {
-      // background: teal;
       width: 80%;
       text-align: center;
+      position: relative;
+      z-index: 2;
+      color: $light;
 
       .info-heading {
         margin-bottom: 0.5em;
-        font-size: 1.4rem;
-        color: $dark;
+        font-size: 1.6rem;
       }
 
       .text {
-        color: $text-color-primary;
-        // background: teal;
         padding: 0 1em;
         margin-bottom: 1.5em;
+        line-height: 2;
       }
 
       .button-wrap {
@@ -65,8 +96,8 @@
           }
 
           &:nth-child(1) {
-            background: $dark;
-            color: $light;
+            background: $light;
+            color: $dark;
           }
 
           &:nth-child(2) {
@@ -77,14 +108,11 @@
     }
 
     @media screen and (max-width: 62em) {
-      // background: red;
-
-      // width: ;
+      width: 70%;
+      height: 400px;
     }
 
     @media screen and (max-width: 43em) {
-      // background: red;
-
       width: 100%;
     }
   }
@@ -92,8 +120,8 @@
   // modal close button
   .btn-wrap {
     position: absolute;
-    top: 1em;
-    left: 530px;
+    top: 20%;
+    right: 28%;
 
     .btn {
       background: transparent;
@@ -108,20 +136,27 @@
       transition: 1000ms cubic-bezier(0.19, 1, 0.22, 1);
     }
 
+    @media screen and (max-width: 62em) {
+      right: 12%;
+    }
+
     @media screen and (max-width: 43em) {
-      left: 50% !important;
-      top: 65%;
-      transform: translateX(-50%);
+      // left: 50% !important;
+      right: unset;
+      top: 70%;
+      // transform: translateX(-50%);`
     }
   }
 }
 
 .is-open {
-  transform: translateX(0);
+  // transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
 }
 
 .open-container {
-  transform: translateX(0) !important;
+  // transform: translateX(0) !important;
   opacity: 1 !important;
 }
 
